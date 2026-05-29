@@ -1,0 +1,78 @@
+# Nmap 7.99 scan initiated Fri May 29 15:15:23 2026 as: nmap -T4 -F -oN scan_results.txt 192.168.31.0/24
+Nmap scan report for jiofiber.local.html (192.168.31.1)
+Host is up (0.0094s latency).
+Not shown: 95 closed tcp ports (reset)
+PORT     STATE SERVICE
+53/tcp   open  domain
+80/tcp   open  http
+443/tcp  open  https
+8080/tcp open  http-proxy
+8443/tcp open  https-alt
+MAC Address: 7C:BF:77:A1:86:82 (Speedtech)
+
+Nmap scan report for 202820170.lan (192.168.31.29)
+Host is up (0.0085s latency).
+Not shown: 99 closed tcp ports (reset)
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+MAC Address: BC:1C:81:AA:07:E3 (Sichuan iLink Technology)
+
+Nmap scan report for Manjula-s-A54.lan (192.168.31.47)
+Host is up (0.013s latency).
+All 100 scanned ports on Manjula-s-A54.lan (192.168.31.47) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 0A:F9:2C:EC:3E:88 (Unknown)
+
+Nmap scan report for 192.168.31.122
+Host is up (0.0055s latency).
+Not shown: 97 closed tcp ports (reset)
+PORT     STATE    SERVICE
+80/tcp   open     http
+443/tcp  open     https
+6000/tcp filtered X11
+MAC Address: 78:AB:BB:67:D3:94 (Samsung Electronics)
+
+Nmap scan report for Aura-2426.lan (192.168.31.123)
+Host is up (0.0081s latency).
+All 100 scanned ports on Aura-2426.lan (192.168.31.123) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 04:C2:9B:73:A0:90 (Aura Home)
+
+Nmap scan report for SetTopBox-2448.lan (192.168.31.181)
+Host is up (0.0060s latency).
+All 100 scanned ports on SetTopBox-2448.lan (192.168.31.181) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 3C:B8:D6:D5:CC:1E (Bluebank Communication Technology)
+
+Nmap scan report for 202819962.lan (192.168.31.197)
+Host is up (0.0095s latency).
+Not shown: 99 closed tcp ports (reset)
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+MAC Address: BC:1C:81:F2:6B:DB (Sichuan iLink Technology)
+
+Nmap scan report for JAYAMMA-s-M14.lan (192.168.31.220)
+Host is up (0.0092s latency).
+All 100 scanned ports on JAYAMMA-s-M14.lan (192.168.31.220) are in ignored states.
+Not shown: 100 closed tcp ports (reset)
+MAC Address: 5A:13:9D:98:15:5D (Unknown)
+
+Nmap scan report for iPhone-3.lan (192.168.31.248)
+Host is up (0.010s latency).
+Not shown: 99 closed tcp ports (reset)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+MAC Address: EE:6A:5B:5D:82:5E (Unknown)
+
+Nmap scan report for LAPTOP-1MLQ19PO.lan (192.168.31.228)
+Host is up (0.00060s latency).
+Not shown: 94 closed tcp ports (reset)
+PORT    STATE    SERVICE
+25/tcp  filtered smtp
+110/tcp filtered pop3
+135/tcp open     msrpc
+139/tcp open     netbios-ssn
+445/tcp open     microsoft-ds
+548/tcp filtered afp
+
+# Nmap done at Fri May 29 15:15:30 2026 -- 256 IP addresses (10 hosts up) scanned in 7.40 seconds
